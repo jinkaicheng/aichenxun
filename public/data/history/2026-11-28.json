@@ -1,0 +1,221 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-29T03:54:11.908Z",
+  "sourcePolicy": {
+    "version": "2026-09-trusted-cn-v3",
+    "mode": "可信来源白名单 + 头部公司与模型优先队列"
+  },
+  "watchlist": [
+    "OpenAI / Codex",
+    "DeepSeek",
+    "Anthropic / Claude",
+    "Google / Gemini",
+    "Meta / Llama",
+    "Microsoft / Copilot",
+    "NVIDIA",
+    "国产头部模型"
+  ],
+  "summary": "昨日从可信白名单中收录 18 条 AI 相关信息，其中 4 条来自头部公司与模型重点队列，主要涉及 OpenAI、Anthropic、国内 AI、行业动态 等方向。所有条目均保留来源和原文入口。",
+  "groups": [
+    {
+      "name": "OpenAI",
+      "articles": [
+        {
+          "id": "f24d91141f11",
+          "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
+          "summary": "该条信息来自专业科技媒体“极客公园”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "极客公园",
+          "sourceUrl": "https://www.geekpark.net",
+          "sourceTier": "专业科技媒体",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTekxzRmVueWExYnVpbDUzd3lUdHhBcUlXSXluUERnYWttZUZlNzg5Uk9FQkdzMmpLMHVSMHllRVdBTU05dzVQeVpISVI?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 00:54:33 GMT"
+        }
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "articles": [
+        {
+          "id": "832a6e798311",
+          "title": "证明黎曼猜想之后，Anthropic未发布AI模型强到令人恐惧",
+          "summary": "该条信息来自权威媒体“ThePaper.cn”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "ThePaper.cn",
+          "sourceUrl": "https://www.thepaper.cn",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOSzVlUWl6NjhLTktUMWhVWVd6ZjV2bWVFQlc0Sm55cV9fZ25lN2RPV2I2QU1EdC1PMWJiRGNCOXViNG5WdnRQQUVvcVpCWDdENFUtTERnVjh6U2F6dlJ0aA?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 01:12:12 GMT"
+        }
+      ]
+    },
+    {
+      "name": "国内 AI",
+      "articles": [
+        {
+          "id": "fc7238e748f6",
+          "title": "手机上跑 DeepSeek 智能体：开源安卓客户端 DSH Go 安装与使用指南",
+          "summary": "该条信息来自企业官方“阿里云开发者社区”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "阿里云开发者社区",
+          "sourceUrl": "https://developer.aliyun.com",
+          "sourceTier": "企业官方",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1RHRYWDFVbF9GOGNudkJSZ2lXUWpOUDJVemZ1OHU5T3A0T3JreU5VTDhzb0htSUtzZ01lM0N6WFNaNHNYUVNoWU5SLS1SM0UzLVNmeXNrdw?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 10:24:32 GMT"
+        },
+        {
+          "id": "4cfba16d479a",
+          "title": "V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试",
+          "summary": "该条信息来自专业科技媒体“财联社”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "财联社",
+          "sourceUrl": "https://www.cls.cn",
+          "sourceTier": "专业科技媒体",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 15:33:58 GMT"
+        },
+        {
+          "id": "a5412b0f64a7",
+          "title": "全新深蓝S07 AI激光版上市限时14.99万元起 率先落地华为引望星驰",
+          "summary": "该条信息来自权威媒体“央视网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "央视网",
+          "sourceUrl": "https://auto.cctv.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16VGpKRHBmOUM5YUFVaUg3enRlZDBrZjVPaFpYc29LTjRaRjNqbVJWVUdtbWV5eDhNUmhZbEdId0Q0LTYyRDJ4Ums4S1AwLUlWWGJnTk5ZV1l3QlZzSC1oTWt0RXdRM3FHZlpBRThXcWRsdzdrMFV6cA?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 09:50:20 GMT"
+        }
+      ]
+    },
+    {
+      "name": "行业动态",
+      "articles": [
+        {
+          "id": "e328ec0d3920",
+          "title": "中国人要做世界AI记忆的先驱",
+          "summary": "该条信息来自权威媒体“新华网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "新华网",
+          "sourceUrl": "https://www.news.cn",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOenZnSzZZYWRkVGVZU3VFN0VYaGxsM3ViZmdIcTQ3eEFyVlhITE5IOFJob3h3U3ZsbzNzelg0WWFMSkZHU0p3aUN0NGNrNWxlb1pSSnVCczdObXdHY1ZpSXpXS1lNMVlTLTNMekxkam5FenZJQ2xjR2o4TEQwenpYUA?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 10:43:57 GMT"
+        },
+        {
+          "id": "f13bc12ba00a",
+          "title": "赓续天工文脉点亮时代光影——央视网联合出品动画电影《天工开物》正式启动，探索“文化+科技+产业”央地共创新模式",
+          "summary": "该条信息来自权威媒体“央视网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "央视网",
+          "sourceUrl": "https://news.cctv.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50Nmh1a2tlM2NwVVgtY29WUnlwVGxCWHRoRzk0Ri04RjFQVjY3MlRfaDV6aXU5T0pHdkhFNmxlTFJCNzdwd3lrd0d3VU5kUlRURXR6OEVMcng5SG9CYXFueHdGaW1sNzktWXRoOHdNcWhycjZ1LVE2dA?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 10:42:00 GMT"
+        },
+        {
+          "id": "9ffbd4a36092",
+          "title": "徐小庆｜AI泡沫：裂缝已现，崩塌未至",
+          "summary": "该条信息来自权威媒体“财新周刊”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "财新周刊",
+          "sourceUrl": "https://weekly.caixin.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1eTBmTXVrN3puVHY0bTZUSUxMR29SNXViclRwRVBPcDlDYUJCZnJnT1FjNjhPRU1FcG9jdGk3d3FHaml6d2pkZWxmODBieWpObVNNUkRwaUdMeHlFbjlXMw?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 10:40:22 GMT"
+        },
+        {
+          "id": "f84f78ebc8af",
+          "title": "全新深蓝L07上市限时14.99万元起",
+          "summary": "该条信息来自权威媒体“新华网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "新华网",
+          "sourceUrl": "https://www.news.cn",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13bEEtakZJSVZKd0xfRWtQOEFnbkpHT1ZaUHFfYnoxUEVtOTdMbjZZNDltS3BrT0tKNXhnZVhCLUhKd204em1fWVNEWkxSSVRoS2lQTUU1amphcWV4cC1VTmlTQ1FsMEwya3phT0Fkc0ZfOEpBeENnZFU0cEw?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 10:34:28 GMT"
+        },
+        {
+          "id": "9e306bea91e6",
+          "title": "中国AI发展决不是“少数人的盛宴”",
+          "summary": "该条信息来自权威媒体“央视网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "央视网",
+          "sourceUrl": "https://news.cctv.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BZkZRUUlEQ2FxY3Boc3VhdWtXZF93Ym8ydndHTkU0WmFpYzZ5V2gzMWd6YmUzbUFYN21lSzVyLURjYjg1eGJtcjhqcTVfeGNxS1E3dWQ5OFVlMjBrdnpVUWxuUndEeWZNUE9vSUxzb2VtVl8tMlB1OA?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 09:03:03 GMT"
+        },
+        {
+          "id": "a5872584bac8",
+          "title": "AI漫游 和美新疆丨穿越千年，天山月下遇少年（第二集）",
+          "summary": "该条信息来自权威媒体“央视网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "央视网",
+          "sourceUrl": "https://news.cctv.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYaWN1ZGlnTVZjSG8taUprZGJfQ01HbUx5ZDFMb2xTQ0tCbjYzY29LSEFPbmFUQ1hxREMwUm1rMFRBeUU2eVB3eldjajJFWGtNQkVmNi1iVWx4am5fZk9fUXRVVl9lZktNMFc5VnVKWVByZm14Z2J5YQ?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 05:19:00 GMT"
+        },
+        {
+          "id": "e093a5ce41b3",
+          "title": "[天下财经]为防考生用AI作弊 韩国学校抢购金属探测器",
+          "summary": "该条信息来自权威媒体“央视网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "央视网",
+          "sourceUrl": "https://tv.cctv.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOOFNjRnZoaFBaYVk3bmZMcE12RWFad3NOdUFwWTFiUGNuOTFteUxRUTB0amJWeHpyN1NzdVhHRHdyYVJtalFPTmdiaGhaekZnZVhWVnMxT0luNFlHaXdJeVNwQUp5R2xTXzVaWTh2ZDBOR0pzUEE?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 05:16:00 GMT"
+        },
+        {
+          "id": "732acf414a45",
+          "title": "[新闻30分]记者调查：AI融脸引争议 “我的脸被AI融走了” 谁之责？",
+          "summary": "该条信息来自权威媒体“央视网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "央视网",
+          "sourceUrl": "https://tv.cctv.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoT2wzSzd1OFN1THdSUGtsaVVwS2JSMEppN3YwYjlVR09PMjJPckFabkpWdV96ZXc5VkQ0RlJSdUlzcEZBdkxPMHc3ZTBMMEdQbzREWmhiQ2hnNXNZbEQ2aHQyVEY2eThaWWd6UXNadHRuMXVpX3c?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 04:22:00 GMT"
+        },
+        {
+          "id": "681e0c731808",
+          "title": "[新闻直播间]AI融脸引争议 “我的脸被AI融走了”谁之责？似像非像的AI融脸 侵权责任如何认定？",
+          "summary": "该条信息来自权威媒体“央视网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "央视网",
+          "sourceUrl": "https://tv.cctv.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VbXNqRjN1NktLanRFcjdBQ3FSQ0JJaXdTZ0tZTnNYU1pZUjB0MHFLVFk3SmpGMjdUNUtwV2RROEJrREE4aXpFbVJzalNFVTZ4dy1DcGtfMW81QlNBRjE3M0NXSnAtNmN4dXZzWVdwWXNLVVpKTlE?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 03:00:00 GMT"
+        },
+        {
+          "id": "efd6527d87cb",
+          "title": "[新闻直播间]AI融脸引争议“我的脸被AI融走了”谁之责？技术解析：AI短剧中人物的“脸”如何生成？",
+          "summary": "该条信息来自权威媒体“央视网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "央视网",
+          "sourceUrl": "https://tv.cctv.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oWWwwM1J4anJhWF81WVhrY0laNm5rWmhYdHpNcVJ2VnVBMUFjX3JLeExpQ3Z6ckw2b0hoMW91UDZtdEVYTWtpVEtIZmJPNEtnbmNJQVYxc2F5WEI5TVp2bW5qcW8xS1NzNS01M2dJYklyMTZIdVE?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 02:58:00 GMT"
+        },
+        {
+          "id": "037f18f73c00",
+          "title": "[新闻直播间]AI融脸引争议“我的脸被AI融走了”谁之责？“脸上的痣都一样” 模特自述遭AI短剧融脸",
+          "summary": "该条信息来自权威媒体“央视网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "央视网",
+          "sourceUrl": "https://tv.cctv.com",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBUG1nVmRBbmJQYWFSaHF4NWlnSGNSbnFaYkpWNENSSnV0TE9lZzZTWE5hWGo1YVNNaUdOT3hEcTJ2Q3hpa2FrMzRxYTQ0Vnp0YUFwWG4tb3BlazdDQkVYU08xS1BtNlM4Q3lER0tWdGRCU0o3b1E?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 02:56:00 GMT"
+        },
+        {
+          "id": "bd7aced80019",
+          "title": "中非广电视听人工智能应用培训班在塞内加尔开班",
+          "summary": "该条信息来自权威媒体“新华网”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "新华网",
+          "sourceUrl": "https://www.news.cn",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CZk1FQVJMMkg3VGZTQjMtWThKaHV4WVY4LTVtbXhZMGlVUTNQSi1DeEhyQ0VTLVl2T2NRcEh5S3EtbWVhenRUN19uSDdISjRrdkxiUThwT0xCQ2RicDh2UHVvaDdvdHhqVnZTMDFVVjNRYUpzN19IQldhT3h0ZGs?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 02:02:48 GMT"
+        },
+        {
+          "id": "8c5547dc512f",
+          "title": "浙江加快打造政法领域人工智能创新发展高地",
+          "summary": "该条信息来自权威媒体“新华网浙江”，本站仅作新闻线索索引，不复制报道正文或图片。请点击原文核验完整内容。",
+          "source": "新华网浙江",
+          "sourceUrl": "https://zj.news.cn",
+          "sourceTier": "权威媒体",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10Z0pKTFpuWlRVeGdzOHVPdUdCY1I2Q3I2dWp5Y2NBWXdIaWpCYVZ6QmpJUUt2Y0IySnVweU1PdmIzOTBfV0c3ZEczV0VHMHoxLVBzRkZoR1Y1UkJ1UkhRMDVqb19KREFQdEEtR2tCaFZyWFVW?oc=5",
+          "publishedAt": "Sat, 28 Nov 2026 01:12:20 GMT"
+        }
+      ]
+    }
+  ]
+}
